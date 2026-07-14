@@ -1,0 +1,8 @@
+{
+  "name": "TMmusicplayer",
+  "description": "A minimalist music search and player with YouTube API integration, drag-and-drop playlists, and smooth transitions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
